@@ -1,0 +1,6 @@
+parakeet-mlx
+mlx-whisper
+mlx-lm
+sounddevice
+numpy
+pynput
